@@ -18,6 +18,7 @@
     "wrangler": "wrangler",
     "dev": "nuxt dev",
     "deploy": "npm run deploy:pages",
+    "deploy": "wrangler deploy --compatibility-flags=nodejs_compat",
     "deploy:pages": "wrangler pages deploy dist",
     "deploy:worker": "wrangler deploy",
     "preview": "wrangler dev --var $(cat .env | sed 's/=/:/g')",
