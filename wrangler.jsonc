@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "sink",
+  "name": "sink-a1jf",
   "main": "dist/server/index.mjs",
   "assets": {
     "binding": "ASSETS",
@@ -24,7 +24,7 @@
   "kv_namespaces": [
     {
       "binding": "KV",
-      "id": "ef93d42dc4b34969bab404d2e80f8dd3" // IMPORTANT: Change this to your KV namespace ID
+      "id": "70394e95262b44299e0bca315c40d336" // IMPORTANT: Change this to your KV namespace ID
     }
   ]
 }
